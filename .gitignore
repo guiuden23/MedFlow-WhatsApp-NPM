@@ -1,0 +1,8 @@
+whatsapp.config.json
+.env
+.env.*
+!.env.example
+node_modules/
+.openai/
+.DS_Store
+*.log

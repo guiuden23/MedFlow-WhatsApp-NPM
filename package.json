@@ -1,0 +1,15 @@
+{
+  "name": "medflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MedFlow — demonstração local",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --check dist/app.js && node --check dist/whatsapp.js && node --check server.js && node --test tests/whatsapp.test.js",
+    "setup:whatsapp": "node integrations/setup.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

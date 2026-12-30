@@ -1,0 +1,14 @@
+{
+  "apiVersion": "v27.0",
+  "appSecret": "",
+  "verifyToken": "",
+  "clinics": [
+    {
+      "clinicId": "demo-clinic",
+      "adminKey": "",
+      "phoneNumberId": "",
+      "accessToken": "",
+      "testRecipient": ""
+    }
+  ]
+}
